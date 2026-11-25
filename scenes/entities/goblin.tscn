@@ -1,0 +1,112 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/prototype/enemy.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_idle_anim_strip_4.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_run_anim_strip_6.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_attack_anim_strip_4.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_death_anim_strip_6.png" id="5"]
+
+[sub_resource type="AtlasTexture" id="a2_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a2_1"]
+atlas = ExtResource("2")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a2_2"]
+atlas = ExtResource("2")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a2_3"]
+atlas = ExtResource("2")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a3_0"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a3_1"]
+atlas = ExtResource("3")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a3_2"]
+atlas = ExtResource("3")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a3_3"]
+atlas = ExtResource("3")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a3_4"]
+atlas = ExtResource("3")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a3_5"]
+atlas = ExtResource("3")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a4_0"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="a4_1"]
+atlas = ExtResource("4")
+region = Rect2(24, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="a4_2"]
+atlas = ExtResource("4")
+region = Rect2(48, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="a4_3"]
+atlas = ExtResource("4")
+region = Rect2(72, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="a5_0"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a5_1"]
+atlas = ExtResource("5")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a5_2"]
+atlas = ExtResource("5")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a5_3"]
+atlas = ExtResource("5")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a5_4"]
+atlas = ExtResource("5")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="a5_5"]
+atlas = ExtResource("5")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("a2_0")}, {"duration": 1.0, "texture": SubResource("a2_1")}, {"duration": 1.0, "texture": SubResource("a2_2")}, {"duration": 1.0, "texture": SubResource("a2_3")}], "loop": true, "name": &"idle", "speed": 10.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("a3_0")}, {"duration": 1.0, "texture": SubResource("a3_1")}, {"duration": 1.0, "texture": SubResource("a3_2")}, {"duration": 1.0, "texture": SubResource("a3_3")}, {"duration": 1.0, "texture": SubResource("a3_4")}, {"duration": 1.0, "texture": SubResource("a3_5")}], "loop": true, "name": &"walk", "speed": 10.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("a4_0")}, {"duration": 1.0, "texture": SubResource("a4_1")}, {"duration": 1.0, "texture": SubResource("a4_2")}, {"duration": 1.0, "texture": SubResource("a4_3")}], "loop": false, "name": &"attack", "speed": 10.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("a5_0")}, {"duration": 1.0, "texture": SubResource("a5_1")}, {"duration": 1.0, "texture": SubResource("a5_2")}, {"duration": 1.0, "texture": SubResource("a5_3")}, {"duration": 1.0, "texture": SubResource("a5_4")}, {"duration": 1.0, "texture": SubResource("a5_5")}], "loop": false, "name": &"death", "speed": 10.0}]
+
+[sub_resource type="RectangleShape2D" id="body"]
+size = Vector2(34, 40)
+
+[node name="goblin" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1")
+health = 3
+speed = 100.0
+reach = 48.0
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0,-20)
+shape = SubResource("body")
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0,-24)
+scale = Vector2(3,3)
+sprite_frames = SubResource("frames")
+animation = &"idle"

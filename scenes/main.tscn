@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://d3dmpsv0otjtv"]
 
-[ext_resource type="Texture2D" uid="uid://dbaq7kex0aj8c" path="res://platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/tileset_64x64(new).png" id="1_0wfyh"]
+[ext_resource type="Script" path="res://scripts/main.gd" id="99_main"]
+[ext_resource type="Texture2D" uid="uid://dbaq7kex0aj8c" path="res://assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/tileset_64x64(new).png" id="1_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://bl7prc8ruuwmt" path="res://scenes/florest_background.tscn" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://css4re54yl0fj" path="res://scenes/lenhador.tscn" id="4_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://buvhl4rs0ovmp" path="res://scenes/protagonista.tscn" id="4_tbgi4"]
@@ -927,6 +928,7 @@ sources/0 = SubResource("TileSetAtlasSource_jyhfs")
 size = Vector2(2543, 154)
 
 [node name="Main" type="Node2D" unique_id=357996651]
+script = ExtResource("99_main")
 
 [node name="Florest-background" parent="." unique_id=1569551011 instance=ExtResource("1_sugp2")]
 position = Vector2(780, 335)
@@ -945,7 +947,7 @@ position = Vector2(4, 10)
 shape = SubResource("RectangleShape2D_ntayv")
 
 [node name="lenhador" parent="." unique_id=739108681 instance=ExtResource("4_jyhfs")]
-position = Vector2(420, 456)
+position = Vector2(400, 463)
 
 [node name="protagonista" parent="." unique_id=983862715 instance=ExtResource("4_tbgi4")]
 position = Vector2(533, 447)

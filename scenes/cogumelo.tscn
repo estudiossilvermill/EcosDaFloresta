@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://2e3xlhwlls0h"]
 
-[ext_resource type="Texture2D" uid="uid://d3fhhpj8e0opq" path="res://Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Run.png" id="1_qom1b"]
-[ext_resource type="Texture2D" uid="uid://cjdmy2lty2rnv" path="res://Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Attack.png" id="2_fajxo"]
-[ext_resource type="Texture2D" uid="uid://cnhwuvgrerus8" path="res://Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Hit.png" id="3_1akjo"]
-[ext_resource type="Texture2D" uid="uid://ce8oc6u1fs6rv" path="res://Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-AttackWithStun.png" id="4_ogxq4"]
-[ext_resource type="Texture2D" uid="uid://dxaikjxifdhll" path="res://Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Idle.png" id="5_m24vh"]
-[ext_resource type="Texture2D" uid="uid://ci706uvms44g2" path="res://Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Die.png" id="6_8dfkv"]
+[ext_resource type="Texture2D" uid="uid://d3fhhpj8e0opq" path="res://assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Run.png" id="1_qom1b"]
+[ext_resource type="Texture2D" uid="uid://cjdmy2lty2rnv" path="res://assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Attack.png" id="2_fajxo"]
+[ext_resource type="Texture2D" uid="uid://cnhwuvgrerus8" path="res://assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Hit.png" id="3_1akjo"]
+[ext_resource type="Texture2D" uid="uid://ce8oc6u1fs6rv" path="res://assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-AttackWithStun.png" id="4_ogxq4"]
+[ext_resource type="Texture2D" uid="uid://dxaikjxifdhll" path="res://assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Idle.png" id="5_m24vh"]
+[ext_resource type="Texture2D" uid="uid://ci706uvms44g2" path="res://assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Die.png" id="6_8dfkv"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_l0mw4"]
 radius = 35.0

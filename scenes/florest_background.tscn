@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bl7prc8ruuwmt"]
 
-[ext_resource type="Texture2D" uid="uid://dchwmko5kplh" path="res://Tall Forest Files/Assets/Layers/back.png" id="1_vqsky"]
-[ext_resource type="Texture2D" uid="uid://dbfcwq554vfdo" path="res://Tall Forest Files/Assets/Layers/far.png" id="2_vqsky"]
-[ext_resource type="Texture2D" uid="uid://cq1grbamj4uhg" path="res://Tall Forest Files/Assets/Layers/middle.png" id="3_vqsky"]
+[ext_resource type="Texture2D" uid="uid://dchwmko5kplh" path="res://assets/environments/Tall Forest Files/Assets/Layers/back.png" id="1_vqsky"]
+[ext_resource type="Texture2D" uid="uid://dbfcwq554vfdo" path="res://assets/environments/Tall Forest Files/Assets/Layers/far.png" id="2_vqsky"]
+[ext_resource type="Texture2D" uid="uid://cq1grbamj4uhg" path="res://assets/environments/Tall Forest Files/Assets/Layers/middle.png" id="3_vqsky"]
 
 [node name="Florest-background" type="Node2D" unique_id=1569551011]
 

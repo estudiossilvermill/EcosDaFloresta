@@ -1,0 +1,6 @@
+# Ecos da Floresta — protótipo de cinco fases
+Abra project.godot na Godot 4.7 e pressione F5. A/D ou setas: movimento; W ou seta para cima: salto; Q: ataque; Esc: pausa. Recolha os três ecos em cada fase e atravesse a porta. Na última fase, derrote também o Guardião. O checkpoint local recupera vida após derrota; Continuar carrega a última fase desbloqueada.
+
+As cenas novas estão em scenes/levels e scenes/entities; scripts novos em scripts/prototype. A cena principal anterior foi mantida. Foram reutilizados sprites de Lio, cogumelo, goblin, slime, coelho, fundos, tiles e escudo. O Guardião usa provisoriamente o cogumelo ampliado; goblins representam os antagonistas na mineração. As cinco fases são variações de um layout-base, não cenários finais. O combate usa alcance e janela temporal, não hitboxes completas. Não há trilha sonora nova. Não há GDD anexado nesta etapa.
+
+Validação: referências estáticas e IDs de recursos das novas cenas verificados. A Godot não está instalada no ambiente; compilação GDScript, execução, jogabilidade e balanceamento não foram testados. Não é uma versão certificada como funcional. O cache .godot original foi mantido; se houver problemas de importação, feche a engine e regenere o cache local. 

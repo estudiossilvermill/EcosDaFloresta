@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dc8gxlle5kyql"]
 
-[ext_resource type="Script" uid="uid://ofh0qo404akh" path="res://scenes/player.gd" id="1_dqkch"]
-[ext_resource type="Texture2D" uid="uid://c2w1q4r7aj8n8" path="res://platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_jump_up_anim_strip_3.png" id="2_dqkch"]
+[ext_resource type="Script" uid="uid://ofh0qo404akh" path="res://scripts/player.gd" id="1_dqkch"]
+[ext_resource type="Texture2D" uid="uid://c2w1q4r7aj8n8" path="res://assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_jump_up_anim_strip_3.png" id="2_dqkch"]
 [ext_resource type="Texture2D" uid="uid://bh5rlxsrufx3h" path="res://assets/vfx/Vivid_Motion_23_ Universal_Status_Effects/ShieldEffect/Spritesheets/ShieldEffect_Sheet_64x64.png" id="2_qlg0r"]
-[ext_resource type="Texture2D" uid="uid://dkxj5n40r36j1" path="res://platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_run_anim_strip_6.png" id="3_qlg0r"]
-[ext_resource type="Texture2D" uid="uid://kro0ofh871op" path="res://platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_idle_anim_strip_4.png" id="3_tuyoq"]
+[ext_resource type="Texture2D" uid="uid://dkxj5n40r36j1" path="res://assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_run_anim_strip_6.png" id="3_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://kro0ofh871op" path="res://assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_idle_anim_strip_4.png" id="3_tuyoq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e1ldp"]
 size = Vector2(13, 15)
@@ -322,7 +322,7 @@ one_shot = true
 process_callback = 0
 wait_time = 5.0
 one_shot = true
-autostart = true
+autostart = false
 
 [connection signal="timeout" from="InvulnerabilityTimer" to="." method="_on_invulnerability_timer_timeout"]
 [connection signal="timeout" from="DamageTimer" to="." method="_on_damage_timer_timeout"]

@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://buvhl4rs0ovmp"]
 
-[ext_resource type="Script" uid="uid://duwk11bwsvq6k" path="res://scenes/protagonista.gd" id="1_3twc5"]
-[ext_resource type="Texture2D" uid="uid://d4h457jc0q1hx" path="res://2D Simple Character/4Sword Attack/SwordAttack Sheet.png" id="2_3alyc"]
-[ext_resource type="Texture2D" uid="uid://dsnd880xmspl5" path="res://2D Simple Character/8Gardening/Gardening Sheet.png" id="3_uwfy3"]
-[ext_resource type="Texture2D" uid="uid://c5dwfsh0qsucn" path="res://2D Simple Character/2Run/Run Sheet.png" id="4_j8fxu"]
-[ext_resource type="Texture2D" uid="uid://cuq5r2bc3af2k" path="res://2D Simple Character/1Idle/Idle Sheet.png" id="5_lk4e0"]
-[ext_resource type="Texture2D" uid="uid://dplh7ulllj504" path="res://2D Simple Character/3Roll/Roll Sheet.png" id="6_l5k0v"]
+[ext_resource type="Script" path="res://scripts/protagonista.gd" id="1_3twc5"]
+[ext_resource type="Texture2D" uid="uid://d4h457jc0q1hx" path="res://assets/characters/2D Simple Character/4Sword Attack/SwordAttack Sheet.png" id="2_3alyc"]
+[ext_resource type="Texture2D" uid="uid://dsnd880xmspl5" path="res://assets/characters/2D Simple Character/8Gardening/Gardening Sheet.png" id="3_uwfy3"]
+[ext_resource type="Texture2D" uid="uid://c5dwfsh0qsucn" path="res://assets/characters/2D Simple Character/2Run/Run Sheet.png" id="4_j8fxu"]
+[ext_resource type="Texture2D" uid="uid://cuq5r2bc3af2k" path="res://assets/characters/2D Simple Character/1Idle/Idle Sheet.png" id="5_lk4e0"]
+[ext_resource type="Texture2D" uid="uid://dplh7ulllj504" path="res://assets/characters/2D Simple Character/3Roll/Roll Sheet.png" id="6_l5k0v"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rhr3r"]
 radius = 238.0
@@ -371,5 +371,5 @@ animation = &"andar"
 frame_progress = 0.043063838
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1864215931]
-position = Vector2(0, -19.87)
-zoom = Vector2(2, 2)
+position = Vector2(0, -1050.004)
+zoom = Vector2(1.3, 1.3)

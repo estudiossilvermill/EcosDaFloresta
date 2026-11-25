@@ -1,0 +1,254 @@
+# Correção de dependências e revisão estática
+
+Cache .godot antigo removido da cópia; a Godot deve reimportar os recursos. Metadados de importação atualizados sem alterar UID ou imagens. Scripts revisados para acesso seguro a propriedades, morte, coleta e respawn. Plataformas do protótipo permitem salto por baixo.
+
+Arquivos alterados: 241
+
+Referências ausentes: []
+IDs inválidos: []
+Regiões de atlas fora dos limites: []
+
+Não foi possível executar Godot neste ambiente. Testes de compilação e jogabilidade permanecem pendentes.
+
+Arquivos alterados:
+- /tmp/ecofix/EcosDaFloresta/assets/characters/SPRITE_PORTRAIT.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/WhatsApp Image 2026-09-18 at 18.04.48.jpeg.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/Dwarf Sprite Sheet 1.3v.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/SPRITE_SHEET.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/CharacterAnimations/Die.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/CharacterAnimations/Happy.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/CharacterAnimations/RecieveDamage.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/CharacterAnimations/Walk.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/CharacterAnimations/Jump.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/CharacterAnimations/Run.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/CharacterAnimations/Attack.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/CharacterAnimations/Idle.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/8Gardening/Gardening3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/8Gardening/Gardening4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/8Gardening/Gardening2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/8Gardening/Gardening Sheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/8Gardening/Gardening1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/7Mining/Mining1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/7Mining/Mining4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/7Mining/Mining3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/7Mining/Mining2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/7Mining/Mining Sheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle10.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle13.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle8.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle Sheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle7.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle9.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle12.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/1Idle/Idle11.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll10.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll11.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll8.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll9.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll Sheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll7.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll13.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/3Roll/Roll12.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/6Wood Cutting/WoodCutting4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/6Wood Cutting/WoodCutting3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/6Wood Cutting/WoodCutting Sheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/6Wood Cutting/WoodCutting2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/6Wood Cutting/WoodCutting1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run7.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run Sheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run8.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/2Run/Run3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack9.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack Sheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack8.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack7.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/4Sword Attack/SwordAttack6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/5Bow Attack/BowAttack4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/5Bow Attack/BowAttack6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/5Bow Attack/BowAttack3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/5Bow Attack/BowAttack1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/5Bow Attack/SimpleArrow.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/5Bow Attack/BowAttack2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/5Bow Attack/BowAttack Sheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/characters/2D Simple Character/5Bow Attack/BowAttack5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/FREE - Blacksmith 2D Pixel Art/Sprites/BLACKSMITH.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/root_props.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/wooden_plate.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/loot_box_anim_strip_12.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/vase_breaking_anim_strip_5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/orb.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/orb_collected_anim_strip_5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/orb_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/explosion_anim_strip_10.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/wood_slab_middle.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/bigflowers_props.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/flowers_props.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/arrow_plate_right.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/apple_item.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/loot_box_anim_opening_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/meat_item.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/health_potion.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/drygrass_props.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/bomb_on_ground_anim_strip_8.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/tiki_torch_props_strip_12.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/stone.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/coin_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/wood_slab_right.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/vase.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/spikes_trap.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/buttom.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/spikes_trap_hit_wall_dust_effect_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/save_point_anim_strip_9.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/lever_turned_right.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/trap_suspended_anim_strip_18.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/wood_slab_left.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/lever_turned_left.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/buttom_pressed.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/save_point_saving_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/trap_spikes_anim_strip_7.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/antidote_potion.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/grass_props.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/arrow_plate_left.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/loot_box_open.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/coin_pickup_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/bomb_thrown_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/strange_door_opening_anim_strip_14.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/strange_door_closed_anim_strip_10.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/spikes.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/miscellaneous sprites/door.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/bg_1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/tileset_64x64(new).png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/background.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/bg_0.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/fg_0.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/waterfall_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/tileset_32x32(new).png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/fg_1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/waterfall_bottom_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/tileset.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/tiles and background_foreground (new)/bg_2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/fauna sprites/bird_flying_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/fauna sprites/rabit_walk_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/fauna sprites/bird_idle_anim_strip_8.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/fauna sprites/bird_walk_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/fauna sprites/fauna_spritesheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/fauna sprites/rabit_idle_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/sword_effect_strip_4(new).png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_before_or_after_jump_srip_2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_jump_up_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_spritesheet(new).png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_pushing_foward_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_jump_double_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_attack_anim_strip_4(new).png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_run_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_jump_down_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_sword_attack_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_idle_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_hit_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/hit_sparkle_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_before_jump_dust_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_after_jump_dust_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_death_anim_strip_8.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/lifes_icon.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/fonts.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/coins_hud.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/hearts_hud.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/lost_hearts_anim_strip_5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/select_icon_anim_strip_5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/health_hud_left.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/health_hud_middle.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/health_hud_right.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/health_menu_hud.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/orbs_hud.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/hud elements/no_hearts_hud.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/blue_fly_death_anim_strip_5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/blue_fly_idle_or_flying_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/orange_fly_hit_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/orange_fly_death_anim_strip_5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/orange_fly_atack_anim_srip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/orange_fly_idle_or_flying_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/blue_fly_hit_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/blue_fly_attack_anim_srip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/fly/fly_spritesheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/slime/slime_hit_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/slime/slime_walk_anim_strip_15.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/slime/slime_spritesheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/slime/slime_idle_anim_strip_5.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/slime/slime_death_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/mushroom/mushroom_spritesheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/mushroom/mushroom_crushed_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/mushroom/mushroom_walk_anim_strip_8.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/mushroom/mushroom_death_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/mushroom/mushroom_hit_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_idle_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_death_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_run_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_attack_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_spritesheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/goblin/goblin_hit_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/worm/worm_death_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/worm/worm_hit_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/worm/worm_walk_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/worm/worm_spritesheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/bomber goblin/bomber_goblin_attack_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/bomber goblin/bomber_goblin_hit_anim_strip_3.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/bomber goblin/bomber_goblin_death_anim_strip_6.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/bomber goblin/bomber_goblin_idle_anim_strip_4.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/packs/platformer_metroidvania asset pack v1.01/enemies sprites/bomber goblin/goblin_bomber_spritesheet.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Layers/middle.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Layers/far.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Layers/back.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Layers/tileset.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Previews/forest.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Layers/Props/moss-1.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Layers/Props/Rock.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Layers/Props/Plant.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/environments/Tall Forest Files/Assets/Layers/Props/moss-2.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom without VFX/Mushroom-Run.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom without VFX/Mushroom-Die.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom without VFX/Mushroom-Hit.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom without VFX/Mushroom-AttackWithStun.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom without VFX/Mushroom-Stun.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom without VFX/Mushroom-Idle.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom without VFX/Mushroom-Attack.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Run.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Die.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Hit.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-AttackWithStun.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Stun.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Idle.png.import
+- /tmp/ecofix/EcosDaFloresta/assets/enemies/Forest_Monsters_FREE/Mushroom/Mushroom with VFX/Mushroom-Attack.png.import
+- scripts/prototype/object.gd
+- scripts/prototype/enemy.gd
+- scripts/prototype/level.gd
+- scripts/prototype/lio.gd
+- scripts/protagonista.gd
+- scripts/flow.gd
+- scripts/player.gd
+- scenes/levels/fase_2.tscn
+- scenes/levels/fase_4.tscn
+- scenes/levels/fase_5.tscn
+- scenes/levels/fase_3.tscn
+- scenes/levels/fase_1.tscn
