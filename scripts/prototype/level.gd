@@ -12,6 +12,7 @@ var ending := false
 @onready var status: Label = $HUD/Status
 @onready var hint: Label = $HUD/Hint
 func _ready() -> void:
+	AudioManager.tocar_fase()
 	if has_node("Ambience"):
 		$Ambience.finished.connect($Ambience.play)
 	player.vida_alterada.connect(_health)
@@ -52,6 +53,7 @@ func finish() -> void:
 		hint.text = "Recolha todos os ecos e derrote o chefe desta fase."
 		return
 	ending = true
+	AudioManager.tocar_sucesso()
 	if index < 5:
 		var file := FileAccess.open("user://ecos.save", FileAccess.WRITE)
 		if file != null:
