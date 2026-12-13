@@ -6,7 +6,7 @@ func _ready() -> void:
 	$Center/Buttons/Quit.pressed.connect(get_tree().quit)
 func _new() -> void:
 	AudioManager.parar_menu()
-	get_tree().change_scene_to_file("res://scenes/levels/fase_1.tscn")
+	get_tree().change_scene_to_file("res://scenes/intro.tscn")
 func _continue() -> void:
 	AudioManager.parar_menu()
 	var file := FileAccess.open("user://ecos.save", FileAccess.READ)

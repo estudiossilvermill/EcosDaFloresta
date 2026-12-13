@@ -322,7 +322,6 @@ one_shot = true
 process_callback = 0
 wait_time = 5.0
 one_shot = true
-autostart = false
 
 [connection signal="timeout" from="InvulnerabilityTimer" to="." method="_on_invulnerability_timer_timeout"]
 [connection signal="timeout" from="DamageTimer" to="." method="_on_damage_timer_timeout"]

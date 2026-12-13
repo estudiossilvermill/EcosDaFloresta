@@ -18,3 +18,7 @@ Thumbs.db
 
 # Metadados do macOS
 __MACOSX/
+*.exe
+*.x86_64
+*.pck
+Executável.zip

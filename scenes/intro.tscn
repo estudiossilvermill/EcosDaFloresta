@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://hu3jpto4hnhn"]
+
+[ext_resource type="Texture2D" uid="uid://bj1v8728ltmuk" path="res://assets/cutscenes/Gemini_Generated_Image_vheabkvheabkvhea.jpeg" id="1_ioskq"]
+[ext_resource type="Script" uid="uid://bivshwgf5wune" path="res://scenes/intro.gd" id="1_yjqpq"]
+
+[node name="Intro" type="Control" unique_id=1338632290]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yjqpq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=245243629]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1906763524]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_right = 200.0
+offset_bottom = 220.0
+grow_horizontal = 2
+texture = ExtResource("1_ioskq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="." unique_id=131579083]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 235.0
+offset_right = 880.0
+offset_bottom = 455.0
+text = "Em Arandor, há uma bela floresta que tem sua energia equilibrada por uma raríssima pedra. Lio, um menino da região, vivia em harmonia com todos os animais até que um lenhador ganancioso roubou a joia e a dividiu em três fragmentos, fazendo com que toda a mata se corrompesse, inclusive o seu guardião. Agora, Lio irá em busca de reunir os fragmentos para restaurar a energia da floresta."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Button" type="Button" parent="." unique_id=824958298]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -219.0
+offset_top = -31.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Pressione Q para continuar"
