@@ -473,5 +473,5 @@ shape = SubResource("CapsuleShape2D_l0mw4")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=592066074]
 scale = Vector2(2.275, 2.375)
 sprite_frames = SubResource("SpriteFrames_ntayv")
-animation = &"idle"
-frame_progress = 0.2480475
+animation = &"andar"
+frame_progress = 0.862739
