@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://dbl5rvpjwte83"]
+
+[ext_resource type="Texture2D" uid="uid://c46b3p3m6jbmd" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0011_0.png" id="1_12acg"]
+[ext_resource type="Texture2D" uid="uid://b0hpwroqtv3n7" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0009_2.png" id="2_ggscj"]
+[ext_resource type="Texture2D" uid="uid://di85xnxqtu47b" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0008_3.png" id="3_wxqpk"]
+[ext_resource type="Texture2D" uid="uid://bwtjdoekijtpw" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0007_Lights.png" id="4_qojfk"]
+[ext_resource type="Texture2D" uid="uid://dy1al3760x45p" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0006_4.png" id="5_vk5im"]
+[ext_resource type="Texture2D" uid="uid://cbsj32x3t1k8e" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0005_5.png" id="6_yltuf"]
+[ext_resource type="Texture2D" uid="uid://dlfhayalfwndu" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0004_Lights.png" id="7_p326h"]
+[ext_resource type="Texture2D" uid="uid://dpmrr83w46hd0" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0003_6.png" id="8_af2pi"]
+[ext_resource type="Texture2D" uid="uid://cob3emroret3q" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0002_7.png" id="9_7jplq"]
+[ext_resource type="Texture2D" uid="uid://dnqqhmdf1bnok" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0001_8.png" id="10_oelr2"]
+[ext_resource type="Texture2D" uid="uid://bev1rfw6c83kl" path="res://cenariosTest/Free Pixel Art Forest/PNG/Background layers/Layer_0000_9.png" id="11_fwo6m"]
+
+[node name="cenario5" type="Node2D" unique_id=1713757507]
+
+[node name="camada0" type="Parallax2D" parent="." unique_id=435948981]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada0" unique_id=1089430166]
+scale = Vector2(3, 3)
+texture = ExtResource("1_12acg")
+centered = false
+
+[node name="camada1" type="Parallax2D" parent="." unique_id=570392940]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada1" unique_id=701518230]
+scale = Vector2(3, 3)
+texture = ExtResource("2_ggscj")
+centered = false
+
+[node name="camada2" type="Parallax2D" parent="." unique_id=962830136]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada2" unique_id=500811763]
+scale = Vector2(3, 3)
+texture = ExtResource("3_wxqpk")
+centered = false
+
+[node name="camada3" type="Parallax2D" parent="." unique_id=915729114]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada3" unique_id=1558815393]
+scale = Vector2(3, 3)
+texture = ExtResource("4_qojfk")
+centered = false
+
+[node name="camada4" type="Parallax2D" parent="." unique_id=1050050752]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada4" unique_id=2100779561]
+scale = Vector2(3, 3)
+texture = ExtResource("5_vk5im")
+centered = false
+
+[node name="camada5" type="Parallax2D" parent="." unique_id=1831388745]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada5" unique_id=1141521413]
+scale = Vector2(3, 3)
+texture = ExtResource("6_yltuf")
+centered = false
+
+[node name="camada6" type="Parallax2D" parent="." unique_id=641309486]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada6" unique_id=682390611]
+scale = Vector2(3, 3)
+texture = ExtResource("7_p326h")
+centered = false
+
+[node name="camada7" type="Parallax2D" parent="." unique_id=1341712938]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada7" unique_id=1380111498]
+scale = Vector2(3, 3)
+texture = ExtResource("8_af2pi")
+centered = false
+
+[node name="camada8" type="Parallax2D" parent="." unique_id=698254154]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada8" unique_id=949241062]
+scale = Vector2(3, 3)
+texture = ExtResource("9_7jplq")
+centered = false
+
+[node name="camada9" type="Parallax2D" parent="." unique_id=1650204551]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada9" unique_id=637319424]
+scale = Vector2(3, 3)
+texture = ExtResource("10_oelr2")
+centered = false
+
+[node name="camada10" type="Parallax2D" parent="." unique_id=693311888]
+repeat_size = Vector2(2700, 0)
+repeat_times = 5
+
+[node name="Sprite0" type="Sprite2D" parent="camada10" unique_id=521610377]
+scale = Vector2(3, 3)
+texture = ExtResource("11_fwo6m")
+centered = false

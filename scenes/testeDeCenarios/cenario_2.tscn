@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://7k8451wtycxt"]
+
+[ext_resource type="Texture2D" uid="uid://dbksnw4bsdlge" path="res://cenariosTest/darkFlorest/main_background.png" id="1_364ms"]
+[ext_resource type="Texture2D" uid="uid://xx0samucq5lx" path="res://cenariosTest/darkFlorest/bgrd_tree1.png" id="2_c2pdn"]
+
+[node name="cenario2" type="Node2D" unique_id=615517345]
+
+[node name="camada0" type="Parallax2D" parent="." unique_id=1179192797]
+repeat_size = Vector2(3000, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="camada0" unique_id=196335920]
+scale = Vector2(3, 3)
+texture = ExtResource("1_364ms")
+centered = false
+
+[node name="camada1" type="Parallax2D" parent="." unique_id=2088732816]
+repeat_size = Vector2(2400, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="camada1" unique_id=1419989127]
+scale = Vector2(3, 5.9097223)
+texture = ExtResource("2_c2pdn")
+centered = false
