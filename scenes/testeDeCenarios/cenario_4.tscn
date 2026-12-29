@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dh8kindq1jpuy"]
+
+[ext_resource type="Texture2D" uid="uid://djk7vmhvfjbdw" path="res://cenariosTest/cave/background1.png" id="1_04meb"]
+[ext_resource type="Texture2D" uid="uid://ce78gqsukdxg7" path="res://cenariosTest/cave/background2.png" id="2_nn3da"]
+[ext_resource type="Texture2D" uid="uid://cmkhko61ebdx1" path="res://cenariosTest/cave/background3.png" id="3_eer2q"]
+[ext_resource type="Texture2D" uid="uid://orjfi3yd1shu" path="res://cenariosTest/cave/background4a.png" id="4_qy4so"]
+
+[node name="cenario4" type="Node2D" unique_id=1262757598]
+
+[node name="camada0" type="Parallax2D" parent="." unique_id=970676379]
+repeat_size = Vector2(2800, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="camada0" unique_id=1850609227]
+scale = Vector2(3, 3)
+texture = ExtResource("1_04meb")
+centered = false
+
+[node name="camada1" type="Parallax2D" parent="." unique_id=1041787902]
+repeat_size = Vector2(2800, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="camada1" unique_id=1635247467]
+scale = Vector2(3, 3)
+texture = ExtResource("2_nn3da")
+centered = false
+
+[node name="camada2" type="Parallax2D" parent="." unique_id=442482991]
+repeat_size = Vector2(2800, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="camada2" unique_id=567266920]
+scale = Vector2(3, 3)
+texture = ExtResource("3_eer2q")
+centered = false
+
+[node name="camada3" type="Parallax2D" parent="." unique_id=2014654294]
+repeat_size = Vector2(2800, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="camada3" unique_id=1507704922]
+scale = Vector2(3, 3)
+texture = ExtResource("4_qy4so")
+centered = false

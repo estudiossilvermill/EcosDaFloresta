@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bmo8vshef5u32"]
+
+[ext_resource type="Texture2D" uid="uid://dylctjthir745" path="res://cenariosTest/wyrdwood/4x/02_the_hollow.png" id="1_70dji"]
+
+[node name="cenario1" type="Node2D" unique_id=1352206464]
+
+[node name="camada0" type="Parallax2D" parent="." unique_id=1837289416]
+repeat_size = Vector2(3000, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="camada0" unique_id=1623792659]
+scale = Vector2(3, 3)
+texture = ExtResource("1_70dji")
+centered = false
